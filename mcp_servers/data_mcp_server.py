@@ -76,6 +76,11 @@ def _get_activity_type(record_id: int) -> str:
     return activities[record_id % len(activities)]
 
 
+def main():
+    """Entry point for the MCP server when run as a package."""
+    mcp.run()
+
+
 if __name__ == "__main__":
     # Run the MCP server
     mcp.run()
